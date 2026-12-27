@@ -28,9 +28,13 @@ Sample Output
 
 Enter Five Subject Marks
 Subject 1: 80
+
 Subject 2: 90
+
 Subject 3: 75
+
 Subject 4: 85
+
 Subject 5: 95
 
 Total Marks = 425
