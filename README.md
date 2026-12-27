@@ -27,6 +27,7 @@ How to Run
 Sample Output
 
 Enter Five Subject Marks
+
 Subject 1: 80
 
 Subject 2: 90
@@ -38,11 +39,12 @@ Subject 4: 85
 Subject 5: 95
 
 Total Marks = 425
+
 Average = 85.00
 
 Author
 
-Yuvaraj S
+ YUVARAJ.S 
 
 Project
 
