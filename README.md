@@ -26,8 +26,7 @@ How to Use
 4. View the resistance value.
 
 Live Website
-
-https://yuvarajs2009.github.io/Winter-Arc-2026/
+https://yuvarajs2009.github.io/Winter-Arc-2026./
 
 Developed By
 
