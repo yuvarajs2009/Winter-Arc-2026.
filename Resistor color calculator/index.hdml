@@ -1,38 +1,77 @@
-const colors = {
-    black: 0,
-    brown: 1,
-    red: 2,
-    orange: 3,
-    yellow: 4,
-    green: 5,
-    blue: 6,
-    violet: 7,
-    grey: 8,
-    white: 9
-};
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resistor Colour Code Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-const multipliers = {
-    black: 1,
-    brown: 10,
-    red: 100,
-    orange: 1000,
-    yellow: 10000,
-    green: 100000,
-    blue: 1000000,
-    gold: 0.1,
-    silver: 0.01
-};
+    <div class="container">
 
-function calculateResistance() {
-    const band1 = document.getElementById("band1").value;
-    const band2 = document.getElementById("band2").value;
-    const multiplier = document.getElementById("multiplier").value;
-    const tolerance = document.getElementById("tolerance").value;
+        <h1>Resistor Colour Code Calculator</h1>
 
-    const value = (colors[band1] * 10 + colors[band2]) *
-                  multipliers[multiplier];
+        <p>Select resistor colour bands</p>
 
-    document.getElementById("result").innerHTML =
-        "Resistance: " + value + " Ω<br>" +
-        "Tolerance: ±" + tolerance + "%";
-}
+        <label>First Band</label>
+        <select id="band1">
+            <option value="brown">Brown</option>
+            <option value="red">Red</option>
+            <option value="orange">Orange</option>
+            <option value="yellow">Yellow</option>
+            <option value="green">Green</option>
+            <option value="blue">Blue</option>
+            <option value="violet">Violet</option>
+            <option value="grey">Grey</option>
+            <option value="white">White</option>
+            <option value="black">Black</option>
+        </select>
+
+        <label>Second Band</label>
+        <select id="band2">
+            <option value="black">Black</option>
+            <option value="brown">Brown</option>
+            <option value="red">Red</option>
+            <option value="orange">Orange</option>
+            <option value="yellow">Yellow</option>
+            <option value="green">Green</option>
+            <option value="blue">Blue</option>
+            <option value="violet">Violet</option>
+            <option value="grey">Grey</option>
+            <option value="white">White</option>
+        </select>
+
+        <label>Multiplier</label>
+        <select id="multiplier">
+            <option value="black">Black (×1)</option>
+            <option value="brown">Brown (×10)</option>
+            <option value="red">Red (×100)</option>
+            <option value="orange">Orange (×1000)</option>
+            <option value="yellow">Yellow (×10000)</option>
+            <option value="green">Green (×100000)</option>
+            <option value="blue">Blue (×1000000)</option>
+            <option value="gold">Gold (×0.1)</option>
+            <option value="silver">Silver (×0.01)</option>
+        </select>
+
+        <label>Tolerance</label>
+        <select id="tolerance">
+            <option value="1">Brown (±1%)</option>
+            <option value="2">Red (±2%)</option>
+            <option value="5">Gold (±5%)</option>
+            <option value="10">Silver (±10%)</option>
+        </select>
+
+        <button onclick="calculateResistance()">
+            Calculate Resistance
+        </button>
+
+        <h3 id="result">Result will appear here</h3>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
